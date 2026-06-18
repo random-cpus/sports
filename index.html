@@ -23,7 +23,7 @@
                     Access Analytics Dashboard
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                 </a>
-                <a href="#request-access" class="cta-button secondary-btn">
+                <a href="#core-analytics" class="cta-button secondary-btn">
                     View Performance Reports
                 </a>
             </div>
@@ -202,33 +202,7 @@
         </div>
     </section>
 
-    <!-- LEAD CAPTURE SECTION -->
-    <section class="lead-capture-section" id="request-access">
-        <div class="container">
-            <div class="lead-capture-container">
-                <h2>Request Platform Access</h2>
-                <p>Register below to receive a demo account and explore our performance reports and analytics dashboard.</p>
-                <form id="access-form" class="lead-form" onsubmit="handleFormSubmit(event)">
-                    <div class="form-group">
-                        <label for="form-name">Name</label>
-                        <input type="text" id="form-name" class="form-input" placeholder="Your Name" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="form-email">Email</label>
-                        <input type="email" id="form-email" class="form-input" placeholder="you@organization.com" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="form-organization">Organization</label>
-                        <input type="text" id="form-organization" class="form-input" placeholder="Club, Team, or Company Name" required>
-                    </div>
-                    <button type="submit" class="form-submit-btn">Request Access</button>
-                </form>
-                <div id="form-success" class="form-success-message">
-                    Our team will contact you shortly.
-                </div>
-            </div>
-        </div>
-    </section>
+
 
     <!-- FOOTER -->
     <footer>
@@ -251,22 +225,6 @@
     <!-- TRACKING PIXEL -->
     <img src="https://asia.adform.net/adfserve/?bn=88109405;1x1inv=1;srctype=3;gdpr=${GDPR};gdpr_consent=${GDPR_CONSENT_50};ord=[timestamp]" width="1" height="1" style="display:none;" alt="tracking pixel"/>
 
-    <!-- FORM SUBMISSION SCRIPT -->
-    <script>
-        function handleFormSubmit(event) {
-            event.preventDefault();
-            const form = document.getElementById('access-form');
-            const successMsg = document.getElementById('form-success');
-            
-            const name = document.getElementById('form-name').value.trim();
-            const email = document.getElementById('form-email').value.trim();
-            const org = document.getElementById('form-organization').value.trim();
-            
-            if (name && email && org) {
-                form.style.display = 'none';
-                successMsg.style.display = 'block';
-            }
-        }
-    </script>
+
 </body>
 </html>
